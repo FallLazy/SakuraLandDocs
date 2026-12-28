@@ -1,0 +1,15 @@
+{
+  "devDependencies": {
+    "vitepress": "^2.0.0-alpha.21"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev config",
+    "docs:build": "vitepress build config",
+    "docs:preview": "vitepress preview config"
+  },
+  "dependencies": {
+    "sass": "^1.109.0",
+    "vitepress-plugin-image-viewer": "^1.1.6",
+    "vitepress-theme-sakura": "^0.5.1"
+  }
+}

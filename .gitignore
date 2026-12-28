@@ -1,0 +1,9 @@
+node_modules/
+
+/config/.vitepress/cache/
+/config/.vitepress/dist/
+/config/.vitepress/.temp/
+/config/.vitepress/types/
+
+.DS_Store
+Thumbs.db
