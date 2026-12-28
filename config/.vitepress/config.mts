@@ -9,7 +9,7 @@ const pagesBasePath = process.env.VITEPRESS_BASE_PATH || ''
 // https://vitepress.dev/reference/site-config
 export default defineConfigWithTheme<ThemeConfig>({
   base: pagesBasePath ? `${pagesBasePath.replace(/\/+$/, '')}/` : '/',
-  srcDir: "..\\src",
+  srcDir: "../src",
   
   title: "SakuraLand",
   description: "Documentation of server",
