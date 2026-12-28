@@ -4,11 +4,9 @@ import { defineConfigWithTheme } from 'vitepress'
 // @ts-expect-error vitepress-theme-sakura does not ship a declaration for this subpath.
 import fixKatex from 'vitepress-theme-sakura/.vitepress/fix-katex'
 
-const pagesBasePath = process.env.VITEPRESS_BASE_PATH || ''
-
 // https://vitepress.dev/reference/site-config
 export default defineConfigWithTheme<ThemeConfig>({
-  base: pagesBasePath ? `${pagesBasePath.replace(/\/+$/, '')}/` : '/',
+  base: '/',
   srcDir: "../src",
   
   title: "SakuraLand",
