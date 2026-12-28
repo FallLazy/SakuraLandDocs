@@ -15,7 +15,7 @@ export default {
     return h(DefaultTheme.Layout, null, {
       'home-hero-actions-before-actions': () =>
         h('div', { class: 'hero-version-row' }, [
-          h('span', { class: 'hero-version' }, '1.21.1 NeoForge + Paper')
+          h('span', { class: 'hero-version' }, '1.21.1 NeoForge + Paper. sakuraland-mc.xyz')
         ])
     })
   },
