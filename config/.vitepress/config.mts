@@ -43,17 +43,49 @@ export default defineConfigWithTheme<ThemeConfig>({
       { text: 'Часто задаваемые вопросы', link: '/FAQ' },
     ],
 
-    sidebar: [
-      {
-        text: 'Правила проекта',
-        items: [
-          { text: 'Общие правила', link: '/Rules/general' },
-          { text: 'Правила общения', link: '/Rules/chat' },
-          { text: 'Правила голосового чата', link: '/Rules/voice' },
-          { text: 'Исключения из правил', link: '/Rules/exceptions' }
-        ]
-      }
-    ],
+    sidebar: {
+      '/Rules/': [
+        {
+          text: 'Правила проекта',
+          items: [
+            { text: 'Общие правила', link: '/Rules/general' },
+            { text: 'Правила общения', link: '/Rules/chat' },
+            { text: 'Правила голосового чата', link: '/Rules/voice' },
+            { text: 'Исключения из правил', link: '/Rules/exceptions' }
+          ]
+        }
+      ],
+      '/Mods/': [
+        {
+          text: 'Модификации',
+          items: [
+            { text: 'Обзор модов', link: '/Mods/i' },
+            { text: 'Create', link: '/Mods/create' },
+            { text: 'HexCasting', link: '/Mods/hexcasting' },
+            { text: 'Weavers Paradise', link: '/Mods/weavers-paradise' },
+            { text: 'Foxes & Stuff', link: '/Mods/foxes-and-stuff' },
+            { text: "Create: Design n' Decor", link: '/Mods/design-n-decor' },
+            { text: 'Chremastics', link: '/Mods/chremastics' }
+          ]
+        }
+      ],
+      '/Features/': [
+        {
+          text: 'Фишки',
+          items: [
+            { text: 'Обзор фишек', link: '/Features/i' }
+          ]
+        }
+      ],
+      '/FAQ': [
+        {
+          text: 'Часто задаваемые вопросы',
+          items: [
+            { text: 'FAQ', link: '/FAQ' }
+          ]
+        }
+      ]
+    },
 
     socialLinks: [
       { icon: 'github', link: 'https://github.com/FallLazy/SakuraLandDocs' }
